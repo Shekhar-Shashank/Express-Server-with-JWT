@@ -1,0 +1,19 @@
+{
+  "name": "expressnodeinterviewproject",
+  "version": "1.0.0",
+  "description": "Create a Node.js + Express REST API with a GET /users endpoint that is secured using JWT authentication, supports pagination through page and limit query parameters, and allows filtering users by role using a query parameter. The API must not use any database and should rely on an in-memory users array, returning the total number of matched users, the current page, and the paginated result. Example:\r Request: GET /users?page=1&limit=2&role=admin with header Authorization: Bearer <JWT_TOKEN>\r Response:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemon": "^3.1.11"
+  }
+}
